@@ -1,0 +1,35 @@
+/* Journey adapter styles for the embedded campus dashboard (see campus-adapter.js). */
+.leaflet-control.map-questions{margin:12px 12px 0 0;padding:10px 15px;min-height:42px;border:2px solid #fff;border-radius:999px;background:#f76900;color:#fff;font:bold 12px/1.2 Verdana,Arial,sans-serif;box-shadow:0 4px 14px #00205c40;cursor:pointer}
+.leaflet-control.map-questions:hover{background:#d95c00}
+.leaflet-control.map-questions[aria-expanded=true]{background:#fff;color:#246f83;border-color:#246f83}
+.leaflet-control.map-questions:focus-visible{outline:3px solid #00205c;outline-offset:3px}
+.profile-questions{margin:12px 0 4px;padding:11px 12px;border-radius:6px;background:#fff6ee;border:1px solid #f6d0b5}
+.profile-questions button{display:block;width:100%;min-height:42px;padding:9px 12px;border:0;border-radius:5px;background:#f76900;color:#fff;font:bold 11px/1.3 Verdana,Arial,sans-serif;text-align:left;cursor:pointer}
+.profile-questions button:hover{background:#d95c00}
+.profile-questions button:focus-visible{outline:3px solid #00205c;outline-offset:3px}
+.profile-questions p{font-size:9px;line-height:1.55;color:#52626b;margin:7px 0 0}
+.concerns-mode .profile-questions{background:#f1f6f7;border-color:#dce4e7}
+.concerns-mode .profile-questions p{margin:0}
+
+/* Embedded in the journey, the map comes first: search and filters, then the map and the selected
+   record, then the dashboard's totals, timeline and comparisons. With the public questions revealed,
+   they sit above the map (and its source cards above the map, sources first), as in the dashboard. */
+body{display:flex;flex-direction:column}
+body>.topline{order:0}
+body>.filters{order:1}
+body>.insight-selection{order:2}
+body>.ai-explainer{order:3}
+body>.explorer{order:6}
+body>.concern-entry{order:7;margin-top:15px}
+body>.concern-deck{order:8}
+body>.metrics{order:9;margin-top:6px}
+body>.status-breakdown{order:10}
+body>.timeline{order:11}
+body>.insights{order:12}
+body>.resultshead{order:13}
+body>.results{order:14}
+body>.pager{order:15}
+body>.method{order:16}
+body>.credit{order:17}
+body.concerns-mode>.concern-entry{order:4;margin-top:0}
+body.concerns-mode>.concern-deck{order:5}

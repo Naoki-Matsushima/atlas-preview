@@ -1,0 +1,234 @@
+{
+  "scope": "Explicit source-reported roles reviewed for a small prototype sample. Other cells remain blank. Not a complete developer inventory or national market ranking; the raw operator field is never split into inferred roles.",
+  "facilities": {
+    "stargate-abilene-tx": {
+      "roles": [
+        {
+          "actor": "Crusoe",
+          "role": "developer",
+          "sourceIndex": 18,
+          "source": {
+            "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-flagship-abilene-data-center-is-live",
+            "kind": "press",
+            "label": "Crusoe announces flagship Abilene data center is live",
+            "publisher": "Crusoe",
+            "retrievedAt": "2026-10-16"
+          },
+          "scope": "Physical AI campus: design, engineering and construction.",
+          "basis": "The cited Crusoe release credits campus delivery and construction to Crusoe.",
+          "reviewedAt": "2026-10-20"
+        },
+        {
+          "actor": "Oracle",
+          "role": "infrastructure",
+          "sourceIndex": 18,
+          "source": {
+            "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-flagship-abilene-data-center-is-live",
+            "kind": "press",
+            "label": "Crusoe announces flagship Abilene data center is live",
+            "publisher": "Crusoe",
+            "retrievedAt": "2026-10-16"
+          },
+          "scope": "Oracle Cloud Infrastructure and AI hardware deployment.",
+          "basis": "The release states that the campus runs on OCI and that Oracle delivered GPU racks.",
+          "reviewedAt": "2026-10-20"
+        },
+        {
+          "actor": "OpenAI",
+          "role": "customer",
+          "sourceIndex": 7,
+          "source": {
+            "url": "https://epoch.ai/data/ai-data-centers/directory/openai-stargate-abilene",
+            "kind": "other",
+            "label": "OpenAI Stargate Abilene | AI Data Centers",
+            "publisher": "Epoch AI",
+            "retrievedAt": "2026-10-16"
+          },
+          "scope": "AI workload / chip user. Contractual tenancy is not inferred.",
+          "basis": "The cited Epoch AI directory explicitly identifies OpenAI as the user of the AI chips.",
+          "reviewedAt": "2026-10-20"
+        }
+      ],
+      "ownership": {
+        "sourceIndex": 17,
+        "source": {
+          "url": "https://taylor-cad.org/wp-content/uploads/2026/08/TaylorCAD_2026_Certified_Adjusted_Appraisal_Roll_17Aug26.zip",
+          "kind": "filing",
+          "label": "Taylor CAD 2026 Certified Adjusted Appraisal Roll (as of August 17, 2026)",
+          "publisher": "Taylor Central Appraisal District",
+          "retrievedAt": "2026-10-16"
+        },
+        "basis": "These are asset-specific statements in Compute Atlas notes citing the 2026 appraisal roll; the underlying roll was not independently re-audited in this update. They do not identify a single whole-campus or equity owner.",
+        "assets": [
+          {
+            "scope": "Land, buildings and campus substations (2026 appraisal notes)",
+            "actor": "Lancium entities"
+          },
+          {
+            "scope": "Building MEP accounts (2026 appraisal notes)",
+            "actor": "Crusoe-managed entities"
+          },
+          {
+            "scope": "Computer equipment in buildings 1 and 2 only (2026 appraisal notes)",
+            "actor": "Oracle America"
+          }
+        ]
+      }
+    },
+    "google-armstrong-county-tx": {
+      "roles": [
+        {
+          "actor": "Crusoe",
+          "role": "developer",
+          "sourceIndex": 3,
+          "source": {
+            "url": "https://www.latitudemedia.com/news/how-a-crusoe-google-campus-became-texas-co-location-test-case/",
+            "kind": "press",
+            "label": "How a Crusoe-Google campus became Texas' co-location test case",
+            "publisher": "Latitude Media",
+            "retrievedAt": "2026-07-07"
+          },
+          "scope": "Goodnight campus; development via GN DC1, LLC.",
+          "basis": "Compute Atlas notes explicitly identify Crusoe Energy as developer through GN DC1, LLC.",
+          "reviewedAt": "2026-10-20"
+        },
+        {
+          "actor": "Google",
+          "role": "customer",
+          "sourceIndex": 3,
+          "source": {
+            "url": "https://www.latitudemedia.com/news/how-a-crusoe-google-campus-became-texas-co-location-test-case/",
+            "kind": "press",
+            "label": "How a Crusoe-Google campus became Texas' co-location test case",
+            "publisher": "Latitude Media",
+            "retrievedAt": "2026-07-07"
+          },
+          "scope": "Named hyperscale tenant/customer.",
+          "basis": "Compute Atlas notes explicitly identify Google as the tenant/customer; no equipment ownership is inferred.",
+          "reviewedAt": "2026-10-20"
+        }
+      ]
+    },
+    "flexential-salisbury-henderson-grove-nc": {
+      "roles": [
+        {
+          "actor": "Trammell Crow Company",
+          "role": "developer",
+          "sourceIndex": 0,
+          "source": {
+            "url": "https://www.salisburypost.com/2026/08/12/salisbury-planning-recommends-henderson-grove-church-data-center-approval/",
+            "kind": "press",
+            "label": "Salisbury Planning recommends Henderson Grove Church data center approval",
+            "publisher": "Salisbury Post",
+            "retrievedAt": "2026-08-19"
+          },
+          "scope": "Henderson Grove Church Road campus.",
+          "basis": "Compute Atlas notes explicitly say developed by Trammell Crow Company.",
+          "reviewedAt": "2026-10-20"
+        },
+        {
+          "actor": "Flexential",
+          "role": "customer",
+          "sourceIndex": 0,
+          "source": {
+            "url": "https://www.salisburypost.com/2026/08/12/salisbury-planning-recommends-henderson-grove-church-data-center-approval/",
+            "kind": "press",
+            "label": "Salisbury Planning recommends Henderson Grove Church data center approval",
+            "publisher": "Salisbury Post",
+            "retrievedAt": "2026-08-19"
+          },
+          "scope": "Named end user of the proposed campus.",
+          "basis": "Compute Atlas notes explicitly identify Flexential as the end user.",
+          "reviewedAt": "2026-10-20"
+        }
+      ]
+    },
+    "digital-realty-aurora-ai-factory-manassas-va": {
+      "roles": [
+        {
+          "actor": "Digital Realty",
+          "role": "developer",
+          "sourceIndex": 0,
+          "source": {
+            "url": "http://web.archive.org/web/20260215011608/https://www.datacenterdynamics.com/en/news/nvidia-to-deploy-emerald-ais-orchestration-software-at-96mw-aurora-data-center-in-manassas-virginia/",
+            "kind": "press",
+            "label": "Nvidia to deploy Emerald AI's orchestration software at 96MW Aurora data center in Manassas, Virginia",
+            "publisher": "Data Center Dynamics (via Internet Archive)",
+            "retrievedAt": "2026-09-09"
+          },
+          "scope": "Aurora AI factory: named physical builder.",
+          "basis": "Compute Atlas notes identify Digital Realty as the builder on its existing site.",
+          "reviewedAt": "2026-10-20"
+        },
+        {
+          "actor": "Nvidia",
+          "role": "customer",
+          "sourceIndex": 0,
+          "source": {
+            "url": "http://web.archive.org/web/20260215011608/https://www.datacenterdynamics.com/en/news/nvidia-to-deploy-emerald-ais-orchestration-software-at-96mw-aurora-data-center-in-manassas-virginia/",
+            "kind": "press",
+            "label": "Nvidia to deploy Emerald AI's orchestration software at 96MW Aurora data center in Manassas, Virginia",
+            "publisher": "Data Center Dynamics (via Internet Archive)",
+            "retrievedAt": "2026-09-09"
+          },
+          "scope": "Named tenant.",
+          "basis": "Compute Atlas notes explicitly identify Nvidia as the tenant; this does not establish ownership of the whole site.",
+          "reviewedAt": "2026-10-20"
+        }
+      ]
+    },
+    "connect-data-centers-oppidan-memphis-tn": {
+      "roles": [
+        {
+          "actor": "Connect Data Centers",
+          "role": "developer",
+          "sourceIndex": 0,
+          "source": {
+            "url": "https://baxtel.com/news/oppidan-submits-paperwork-for-a-99-000-sq-ft-data-center-in-memphis-tennessee",
+            "kind": "press",
+            "label": "Oppidan Submits Paperwork For a 99,000 sq ft Data Center in Memphis, Tennessee (May 5, 2023)",
+            "publisher": "Baxtel",
+            "retrievedAt": "2026-09-21"
+          },
+          "scope": "Memphis single-story campus; Oppidan division.",
+          "basis": "Compute Atlas notes explicitly identify Connect Data Centers as the developer and as an Oppidan division.",
+          "reviewedAt": "2026-10-20"
+        }
+      ]
+    },
+    "1547-alohanap-kapolei-hi": {
+      "roles": [
+        {
+          "actor": "fifteenfortyseven Critical Systems Realty",
+          "role": "developer",
+          "sourceIndex": 2,
+          "source": {
+            "url": "https://www.datacenterknowledge.com/business/hawaii-data-center-alohanap-now-fully-operational",
+            "kind": "press",
+            "label": "Hawaii Data Center AlohaNAP Now Fully Operational",
+            "publisher": "Data Center Knowledge",
+            "retrievedAt": "2026-10-02"
+          },
+          "scope": "Original AlohaNAP development, before later acquisition/expansion.",
+          "basis": "Compute Atlas notes state that 1547 developed the site with Hawaii Pacific Teleport.",
+          "reviewedAt": "2026-10-20"
+        },
+        {
+          "actor": "Hawaii Pacific Teleport",
+          "role": "developer",
+          "sourceIndex": 2,
+          "source": {
+            "url": "https://www.datacenterknowledge.com/business/hawaii-data-center-alohanap-now-fully-operational",
+            "kind": "press",
+            "label": "Hawaii Data Center AlohaNAP Now Fully Operational",
+            "publisher": "Data Center Knowledge",
+            "retrievedAt": "2026-10-02"
+          },
+          "scope": "Original AlohaNAP co-development.",
+          "basis": "Compute Atlas notes explicitly identify Hawaii Pacific Teleport as co-developer.",
+          "reviewedAt": "2026-10-20"
+        }
+      ]
+    }
+  }
+}

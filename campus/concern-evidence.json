@@ -1,0 +1,233 @@
+{
+  "scope": "Selected illustrative source-linked examples, not a complete count of concern records. All facility IDs and source links exist in the saved Compute Atlas snapshot. Topic labels and short summaries are editorial demo annotations.",
+  "entries": [
+    {
+      "id": "global-ai-windsor-co",
+      "name": "Global AI Windsor Data Center (former Kodak/Carestream campus)",
+      "location": {
+        "lat": 40.4653149,
+        "lon": -104.909,
+        "city": "Windsor",
+        "state": "CO",
+        "county": "Weld",
+        "street": "2000 Howard Smith Avenue W",
+        "precision": "approximate"
+      },
+      "status": "under_construction",
+      "lastUpdated": "2026-09-30",
+      "topics": [
+        "power",
+        "grid",
+        "water"
+      ],
+      "sourceIndex": 0,
+      "source": {
+        "url": "https://www.cpr.org/2026/08/07/weld-county-ai-data-center/",
+        "kind": "press",
+        "label": "Weld County officials have told an AI company to stop construction on a new data center. Three times. (read via Internet Archive)",
+        "publisher": "Colorado Public Radio",
+        "retrievedAt": "2026-08-26"
+      },
+      "community": {
+        "notes": "Weld County posted stop-work orders on the property on 2026-05-07, 2026-06-11 and again on an unspecified date for un-permitted construction, and issued a formal order to abate on 2026-07-20. The county received hundreds of public comments; the site is in the Use by Special Review process. Windsor states it has not approved or endorsed the project.",
+        "status": "contested",
+        "sourceIndex": 0
+      },
+      "summary": "CPR describes resident questions about power and water supply, and county enforcement over construction approvals.",
+      "basis": "Demo topic selection from an existing Compute Atlas source; concerns are attributed statements, not findings of harm.",
+      "followUp": {
+        "sourceIndex": 2,
+        "source": {
+          "url": "https://www.kunc.org/news/2026-09-12/weld-county-commissioners-approve-permit-for-global-ai-data-center",
+          "kind": "press",
+          "label": "Weld County commissioners approve permit for Global AI data center",
+          "publisher": "KUNC",
+          "retrievedAt": "2026-09-30"
+        }
+      }
+    },
+    {
+      "id": "mason-county-hyperscale-campus-maysville-ky",
+      "name": "Mason County Data Center Campus",
+      "location": {
+        "lat": 38.6856147,
+        "lon": -83.8517119,
+        "city": "Maysville",
+        "state": "KY",
+        "county": "Mason",
+        "precision": "approximate"
+      },
+      "status": "proposed",
+      "lastUpdated": "2026-09-15",
+      "topics": [
+        "power",
+        "water"
+      ],
+      "sourceIndex": 1,
+      "source": {
+        "url": "https://www.wvxu.org/local-news/2026-08-04/data-center-maysville-kentucky-land-use-debate",
+        "kind": "press",
+        "label": "Data center near Maysville sparks debate about land use",
+        "publisher": "WVXU",
+        "retrievedAt": "2026-09-15"
+      },
+      "community": {
+        "notes": "The grassroots group 'We Are Mason County, KY' sued the county and its planning commission, arguing the approval process was rushed and that the county's comprehensive plan does not address where or how many data centers may be built. Residents have raised concerns about diesel generator noise, water use, electricity rates, air quality and displacement from a mobile home park; a 'Save Mason County' petition gathered more than 500 confirmed resident signatures.",
+        "status": "litigation",
+        "sourceIndex": 1
+      },
+      "summary": "WVXU reports concerns about electricity rates, water demand and land use, alongside officials’ arguments for economic benefits.",
+      "basis": "Demo topic selection from an existing Compute Atlas source; concerns are attributed statements, not findings of harm."
+    },
+    {
+      "id": "iren-project-emerald-kiowa-ok",
+      "name": "Project Emerald (Kiowa)",
+      "location": {
+        "lat": 34.7206516,
+        "lon": -95.8991586,
+        "city": "Kiowa",
+        "state": "OK",
+        "county": "Pittsburg",
+        "precision": "approximate"
+      },
+      "status": "proposed",
+      "lastUpdated": "2026-09-14",
+      "topics": [
+        "power",
+        "grid",
+        "water"
+      ],
+      "sourceIndex": 1,
+      "source": {
+        "url": "https://www.mcalesternews.com/news/proposed-data-center-concerns-residents/article_41fbeecd-9293-49d4-8156-1d3aaa3f686b.html",
+        "kind": "press",
+        "label": "Proposed data center concerns residents",
+        "publisher": "McAlester News-Capital",
+        "retrievedAt": "2026-09-14"
+      },
+      "community": {
+        "notes": "Residents raised concerns over electricity costs, water use, noise, property values, pre-existing oil leases and grid reliability; two public meetings were scheduled at Kiowa High School in May 2026.",
+        "status": "contested",
+        "sourceIndex": 1
+      },
+      "summary": "The database’s community record links resident concerns about electricity costs, grid reliability and water use to this local report.",
+      "basis": "Demo topic selection from an existing Compute Atlas source; concerns are attributed statements, not findings of harm."
+    },
+    {
+      "id": "allegheny-dc-springdale-cheswick-pa",
+      "name": "Springdale Data Center (former Cheswick Generating Station)",
+      "location": {
+        "lat": 40.5425,
+        "lon": -79.7844,
+        "city": "Springdale",
+        "state": "PA",
+        "county": "Allegheny",
+        "precision": "approximate"
+      },
+      "status": "permitted",
+      "lastUpdated": "2026-09-12",
+      "topics": [
+        "grid",
+        "water"
+      ],
+      "sourceIndex": 0,
+      "source": {
+        "url": "https://www.wesanews.org/environment-energy/2025-09-29/allegheny-county-springdale-cheswick-data-center-concern",
+        "kind": "press",
+        "label": "Coal plant to data center: Allegheny County community voices concern",
+        "publisher": "90.5 WESA",
+        "retrievedAt": "2026-08-17"
+      },
+      "community": {
+        "notes": "Residents raised noise, air quality, water use and grid-reliability concerns at planning commission and council hearings; a Change.org petition against the project gathered more than 300 signatures.",
+        "status": "contested",
+        "sourceIndex": 0
+      },
+      "summary": "The database records residents raising water-use and grid-reliability questions at local hearings.",
+      "basis": "Demo topic selection from an existing Compute Atlas source; concerns are attributed statements, not findings of harm.",
+      "followUp": {
+        "sourceIndex": 3,
+        "source": {
+          "url": "https://www.alleghenyfront.org/springdale-allegheny-county-data-center-approval/",
+          "kind": "press",
+          "label": "Springdale data center gets green light",
+          "publisher": "The Allegheny Front",
+          "retrievedAt": "2026-09-12"
+        }
+      }
+    },
+    {
+      "id": "terawulf-lansing-ny",
+      "name": "TeraWulf AI Data Center Campus, Lansing",
+      "location": {
+        "lat": 42.5453,
+        "lon": -76.4968,
+        "city": "Lansing",
+        "state": "NY",
+        "county": "Tompkins",
+        "precision": "exact"
+      },
+      "status": "proposed",
+      "lastUpdated": "2026-09-21",
+      "topics": [
+        "water"
+      ],
+      "sourceIndex": 0,
+      "source": {
+        "url": "https://www.ithaca.com/news/regional_news/tompkins-county-legislature-urges-state-to-deny-water-permit-for-lansing-data-center/article_1d89f22d-fcd0-43b3-97e2-173e08a483ea.html",
+        "kind": "press",
+        "label": "Tompkins County Legislature Urges State to Deny Water Permit for Lansing Data Center",
+        "publisher": "Ithaca.com",
+        "retrievedAt": "2026-07-06"
+      },
+      "community": {
+        "notes": "19,700-signature petition (17,000 from NY state) submitted to Lansing Town Board. Tompkins County Legislature voted 12-1 on January 20, 2026 urging NYSDEC to reject water withdrawal permit. TeraWulf threatened legal action against Town of Lansing over alleged Open Meeting Law violations. Multiple adjacent towns (Dryden, Danby) passed laws blocking data center development in response.",
+        "status": "opposed",
+        "sourceIndex": 0
+      },
+      "summary": "The linked report discusses a county legislature’s request to reject a water-withdrawal permit for the proposed campus.",
+      "basis": "Demo topic selection from an existing Compute Atlas source; concerns are attributed statements, not findings of harm.",
+      "followUp": {
+        "sourceIndex": 2,
+        "source": {
+          "url": "https://www.cornellsun.com/article/2026/04/terawulf-affiliate-approved-to-draw-1-million-gallons-per-day-from-cayuga-lake",
+          "kind": "press",
+          "label": "TeraWulf Affiliate Approved to Draw 1 Million Gallons Per Day From Cayuga Lake",
+          "publisher": "The Cornell Daily Sun",
+          "retrievedAt": "2026-09-09"
+        }
+      }
+    },
+    {
+      "id": "rhea-data-blacks-creek-campus-ada-county-id",
+      "name": "Rhea Data Blacks Creek Campus",
+      "location": {
+        "lat": 43.4593323,
+        "lon": -116.1412266,
+        "state": "ID",
+        "county": "Ada",
+        "precision": "approximate"
+      },
+      "status": "proposed",
+      "lastUpdated": "2026-10-04",
+      "topics": [
+        "climate"
+      ],
+      "sourceIndex": 0,
+      "source": {
+        "url": "https://www.eastidahonews.com/2026/09/massive-data-center-with-power-plant-planned-for-public-land-in-idaho/",
+        "kind": "press",
+        "label": "Massive data center with power plant planned for public land in Idaho",
+        "publisher": "East Idaho News",
+        "retrievedAt": "2026-10-04"
+      },
+      "community": {
+        "notes": "The Idaho Sierra Club called the proposal 'unacceptable', citing air quality, climate and water. Golden Eagle Audubon Society raised concerns about the adjacent Blacks Creek bird reserve. Boise Mayor Lauren McLean said public lands should stay in public hands and called for a statewide framework before large data centers are approved.",
+        "status": "contested",
+        "sourceIndex": 4
+      },
+      "summary": "An Idaho Sierra Club representative raises climate and air-quality objections to the proposed gas-powered campus in this Idaho Statesman report, republished by East Idaho News.",
+      "basis": "Demo topic selection from an existing Compute Atlas source; concerns are attributed statements, not findings of harm."
+    }
+  ]
+}
